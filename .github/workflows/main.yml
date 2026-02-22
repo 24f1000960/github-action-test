@@ -1,0 +1,11 @@
+name: My First GitHub Action
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f1000960@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
